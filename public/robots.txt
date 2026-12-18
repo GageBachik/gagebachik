@@ -1,4 +1,4 @@
-Sitemap: https://www.gagebachik.com/feed.xml
+Sitemap: https://www.gagebachik.com/sitemap.xml
 User-agent: *
 Allow: /*
 
